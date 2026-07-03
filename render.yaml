@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: real-erpnext-pcnc
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: SUPABASE_URL
+        value: https://dvsmcmhkwjtjgfjnxlvj.supabase.co
+      - key: SUPABASE_ANON_KEY
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImR2c21jbWhrd2p0amdmam54bHZqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODMwNTgxOTksImV4cCI6MjA5ODYzNDE5OX0.b-IyOHdcVKVyDhkT2OVoq31KdXLayiqwtklQwOHDpqI
