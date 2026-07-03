@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "autoname": "format:CAPA-{YYYY}-{#####}",
+ "creation": "2026-07-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "action_type",
+  "status",
+  "column_break_1",
+  "assigned_to",
+  "target_completion_date",
+  "linked_ncr",
+  "section_break_1",
+  "root_cause_analysis",
+  "corrective_action_plan",
+  "preventive_action_plan"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "action_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Action Type",
+   "options": "Corrective Action\nPreventive Action\nSupplier 8D Report"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nInvestigation\nImplementation\nVerification\nClosed"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "target_completion_date",
+   "fieldtype": "Date",
+   "label": "Target Date"
+  },
+  {
+   "fieldname": "linked_ncr",
+   "fieldtype": "Link",
+   "label": "Linked NCR",
+   "options": "Non Conformance Report"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Investigation & Actions"
+  },
+  {
+   "fieldname": "root_cause_analysis",
+   "fieldtype": "Text Editor",
+   "label": "Root Cause Analysis (5 Why / Fishbone)"
+  },
+  {
+   "fieldname": "corrective_action_plan",
+   "fieldtype": "Text Editor",
+   "label": "Immediate Corrective Action"
+  },
+  {
+   "fieldname": "preventive_action_plan",
+   "fieldtype": "Text Editor",
+   "label": "Long-Term Preventive Action (Process / CNC Tooling Change)"
+  }
+ ],
+ "links": [],
+ "modified": "2026-07-01 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "CNC Manufacturing",
+ "name": "CAPA Action",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Quality Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

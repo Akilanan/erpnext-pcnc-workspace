@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include cnc_manufacturing *.css
+recursive-include cnc_manufacturing *.csv
+recursive-include cnc_manufacturing *.html
+recursive-include cnc_manufacturing *.ico
+recursive-include cnc_manufacturing *.js
+recursive-include cnc_manufacturing *.json
+recursive-include cnc_manufacturing *.md
+recursive-include cnc_manufacturing *.png
+recursive-include cnc_manufacturing *.py
+recursive-include cnc_manufacturing *.svg
+recursive-include cnc_manufacturing *.txt
+recursive-exclude cnc_manufacturing *.pyc

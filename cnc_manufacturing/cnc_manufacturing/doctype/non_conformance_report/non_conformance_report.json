@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "autoname": "format:NCR-{YYYY}-{#####}",
+ "creation": "2026-07-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_code",
+  "work_order",
+  "job_card",
+  "inspection_stage",
+  "column_break_1",
+  "defect_type",
+  "quantity_rejected",
+  "status",
+  "capa_action",
+  "section_break_1",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Code",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "work_order",
+   "fieldtype": "Link",
+   "label": "Work Order",
+   "options": "Work Order"
+  },
+  {
+   "fieldname": "job_card",
+   "fieldtype": "Link",
+   "label": "Job Card",
+   "options": "Job Card"
+  },
+  {
+   "fieldname": "inspection_stage",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Inspection Stage",
+   "options": "Incoming (IQC)\nIn-Process (IPQC)\nFinal (FQC)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "defect_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Defect Type",
+   "options": "Dimensional Out of Tolerance\nSurface Roughness / Finish\nMaterial Crack / Inclusion\nTool Mark / Burr\nOther"
+  },
+  {
+   "fieldname": "quantity_rejected",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rejected Qty",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nUnder Review\nScrap Approved\nRework Assigned\nClosed"
+  },
+  {
+   "fieldname": "capa_action",
+   "fieldtype": "Link",
+   "label": "Linked CAPA Action",
+   "options": "CAPA Action"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Detailed Findings"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Defect Description & Measurement Log"
+  }
+ ],
+ "links": [],
+ "modified": "2026-07-01 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "CNC Manufacturing",
+ "name": "Non Conformance Report",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Quality Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
